@@ -1,0 +1,21 @@
+@font-face{font-family:"Saira C";src:url("fonts/SairaCondensed-900.woff2") format("woff2");font-weight:900;font-display:block}
+@font-face{font-family:"Saira SC";src:url("fonts/SairaSemiCondensed-700.woff2") format("woff2");font-weight:700;font-display:block}
+html,body{margin:0;background:transparent}
+#stage{position:relative;width:1080px;height:1920px;overflow:hidden;background:transparent}
+.clip{position:absolute}
+.divider{left:0;top:623px;width:1080px;height:6px;background:linear-gradient(90deg,#c98a1c,#f7d77a,#c98a1c);box-shadow:0 0 18px rgba(243,201,90,.6)}
+.cap{left:40px;width:1000px;top:900px;text-align:center}
+.cap .line{display:inline-block;transform-origin:50% 50%}
+.cap .w{display:inline-block;margin:0 .26em;font-family:"Saira C";font-weight:900;font-style:italic;font-size:104px;line-height:1.02;color:#fff;
+ -webkit-text-stroke:10px #000;paint-order:stroke fill;white-space:nowrap}
+.hook{left:0;width:1080px;top:660px;text-align:center}
+.hook .h1,.hook .h2{display:inline-block;font-family:"Saira C";font-weight:900;font-style:italic;padding:6px 26px;transform-origin:50% 50%}
+.hook .h1{font-size:78px;color:#0b0b0d;background:linear-gradient(180deg,#f7d77a,#d79a2a)}
+.hook .h2{font-size:58px;color:#fff;background:#0b0b0d;margin-top:10px;border:3px solid #d9a63a}
+.flash{left:0;top:629px;width:1080px;height:1291px;background:#fff;opacity:0}
+.replay{left:0;top:665px;padding:10px 30px 10px 26px;background:#0b0b0d;border:3px solid #d9a63a;border-left:none;font-family:"Saira SC";font-weight:700;font-size:44px;letter-spacing:.12em;color:#fff;display:flex;align-items:center;gap:14px}
+.replay i{width:22px;height:22px;border-radius:50%;background:#ff3b3b;display:inline-block}
+.endtag{left:0;width:1080px;top:1300px;text-align:center}
+.endtag .et1,.endtag .et2{display:table;margin-left:auto;margin-right:auto;font-family:"Saira C";font-weight:900;font-style:italic;padding:6px 24px}
+.endtag .et1{font-size:60px;color:#0b0b0d;background:linear-gradient(180deg,#f7d77a,#d79a2a)}
+.endtag .et2{font-size:48px;color:#fff;background:#0b0b0d;border:3px solid #d9a63a;margin-top:8px}

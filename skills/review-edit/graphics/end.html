@@ -1,0 +1,33 @@
+<!-- End card template: swap in your badge.png, name, tagline and links. Screenshot at 3840x2160 with headless Chrome. -->
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:SC;src:url(SairaCondensed-900.woff2) format("woff2");font-weight:900}
+@font-face{font-family:SSC;src:url(SairaSemiCondensed-700.woff2) format("woff2");font-weight:700}
+html,body{margin:0;width:3840px;height:2160px;overflow:hidden;background:#0b0a08}
+.bg{position:absolute;inset:0;background:
+ radial-gradient(ellipse at 45% 50%,rgba(70,52,20,.55),rgba(0,0,0,0) 60%),
+ repeating-linear-gradient(45deg,rgba(255,255,255,.025) 0 6px,rgba(0,0,0,0) 6px 12px),
+ repeating-linear-gradient(-45deg,rgba(255,255,255,.02) 0 6px,rgba(0,0,0,0) 6px 12px),
+ linear-gradient(180deg,#14120d,#090807)}
+.stripes{position:absolute;right:-760px;top:-200px;width:900px;height:2600px;transform:skewX(-24deg)}
+.stripes i{position:absolute;top:0;bottom:0;display:block}
+.s1{left:0;width:150px;background:linear-gradient(#f3c95a,#d9a63a)}
+.s2{left:200px;width:44px;background:#e9e6df}
+.s3{left:280px;width:22px;background:#a8842f}
+.wrap{position:absolute;left:260px;top:0;bottom:0;display:flex;align-items:center;gap:130px}
+.badge{width:1150px;height:1150px;border-radius:50%;box-shadow:0 30px 120px rgba(0,0,0,.7),0 0 0 10px rgba(217,166,58,.25)}
+.txt{display:flex;flex-direction:column;align-items:flex-start}
+.word{font-family:SC;font-weight:900;font-style:italic;font-size:330px;line-height:.9;letter-spacing:4px;
+ background:linear-gradient(180deg,#ffe39a 0%,#f3c95a 45%,#c8902a 100%);-webkit-background-clip:text;color:transparent;
+ filter:drop-shadow(0 10px 0 rgba(0,0,0,.55))}
+.tag{font-family:SSC;font-weight:700;font-size:92px;letter-spacing:14px;color:#f2eee4;margin:56px 0 0 10px}
+.tag b{color:#f3c95a;font-weight:700}
+.chip{margin:70px 0 0 0;transform:skewX(-12deg);background:linear-gradient(90deg,#f3c95a,#d9a63a);padding:30px 70px}
+.chip span{display:block;transform:skewX(12deg);font-family:SSC;font-weight:700;font-size:84px;letter-spacing:8px;color:#14120d}
+.chip span:before{content:"";display:inline-block;width:46px;height:46px;border-radius:50%;background:#14120d;margin-right:34px;vertical-align:4px}
+.url{font-family:SSC;font-weight:700;font-size:96px;letter-spacing:10px;color:#d9a63a;margin:60px 0 0 8px}
+</style></head><body><div class="bg"></div>
+<div class="stripes"><i class="s1"></i><i class="s2"></i><i class="s3"></i></div>
+<div class="wrap"><img class="badge" src="badge.png">
+<div class="txt"><div class="word">YOUR CHANNEL</div><div class="tag">SIM RACING <b>/</b> GEAR REVIEWS <b>/</b> TECH</div>
+<div class="chip"><span>LIVE ON TWITCH</span></div><div class="url">TWITCH.TV/YOURCHANNEL</div></div></div>
+</body></html>
