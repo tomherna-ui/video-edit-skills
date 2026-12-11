@@ -22,7 +22,7 @@ They're the workflow used on Tom's Apex since October 2026, with the lessons fro
    The scripts need a Python that has these packages. Claude can find it (`uv tool dir`) or set one up if it's missing.
 3. Clone this repo and run the installer. It links both skills into `~/.claude/skills/` and downloads GSAP:
    ```bash
-   git clone git@github.com:tomherna-ui/video-edit-skills.git ~/video-edit-skills
+   git clone https://github.com/tomherna-ui/video-edit-skills.git ~/video-edit-skills
    ~/video-edit-skills/install.sh
    ```
 4. Start a new Claude Code session and ask, for example, "make some Shorts from last night's stream" or
